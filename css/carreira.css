@@ -1,0 +1,61 @@
+/* css/carreira.css */
+.carreira-section {
+    width: 100%;
+    max-width: 800px;
+}
+
+.carreira-section h2 {
+    font-size: 2.2rem;
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.destaque {
+    color: var(--cor-neon);
+}
+
+.timeline {
+    position: relative;
+    border-left: 2px solid var(--bg-card);
+    padding-left: 2rem;
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 2.5rem;
+}
+
+.timeline-dot {
+    position: absolute;
+    left: calc(-2rem - 6px);
+    top: 5px;
+    width: 10px;
+    height: 10px;
+    background-color: var(--cor-neon);
+    border-radius: 50%;
+    box-shadow: 0 0 10px var(--cor-neon);
+}
+
+.timeline-content {
+    background: var(--bg-card);
+    padding: 1.5rem;
+    border-radius: 10px;
+}
+
+.timeline-content h3 {
+    font-size: 1.3rem;
+    color: var(--cor-texto);
+}
+
+.timeline-content h4 {
+    color: var(--cor-neon-hover);
+    font-size: 0.95rem;
+    margin-bottom: 0.8rem;
+    font-weight: 500;
+}
+
+.timeline-content p {
+    color: var(--cor-subtexto);
+    line-height: 1.5;
+    font-size: 0.95rem;
+}

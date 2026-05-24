@@ -1,0 +1,58 @@
+/* css/cursos.css */
+.cursos-section {
+    width: 100%;
+    max-width: 900px;
+}
+
+.cursos-section h2 {
+    font-size: 2.2rem;
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.destaque {
+    color: var(--cor-neon);
+}
+
+.grid-cursos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.card-curso {
+    background: var(--bg-card);
+    padding: 2rem;
+    border-radius: 12px;
+    border-left: 4px solid var(--cor-neon);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-curso:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 242, 254, 0.1);
+}
+
+.card-curso h3 {
+    font-size: 1.4rem;
+    margin-bottom: 0.5rem;
+}
+
+.card-curso h4 {
+    color: var(--cor-neon-hover);
+    font-weight: 500;
+    margin-bottom: 0.2rem;
+}
+
+.local {
+    font-size: 0.85rem;
+    color: var(--cor-subtexto);
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+}
+
+.descricao {
+    color: var(--cor-subtexto);
+    line-height: 1.5;
+    font-size: 0.95rem;
+}

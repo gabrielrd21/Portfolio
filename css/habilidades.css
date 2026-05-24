@@ -1,0 +1,43 @@
+/* css/habilidades.css */
+.habilidades-section {
+    width: 100%;
+    max-width: 900px;
+}
+
+.habilidades-section h2 {
+    font-size: 2.2rem;
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.destaque {
+    color: var(--cor-neon);
+}
+
+.container-skills {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 3rem;
+}
+
+.coluna-skills h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+    color: var(--cor-neon-hover);
+    border-bottom: 2px solid rgba(255,255,255,0.1);
+    padding-bottom: 0.5rem;
+}
+
+.skill-item {
+    background: var(--bg-card);
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    border: 1px solid rgba(255,255,255,0.05);
+    transition: transform 0.2s;
+}
+
+.skill-item:hover {
+    transform: translateX(5px);
+    border-color: var(--cor-neon);
+}

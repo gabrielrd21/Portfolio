@@ -1,0 +1,50 @@
+/* css/redes.css */
+.redes-section {
+    text-align: center;
+    width: 100%;
+    max-width: 700px;
+}
+
+.redes-section h2 {
+    font-size: 2.2rem;
+    margin-bottom: 0.5rem;
+}
+
+.destaque {
+    color: var(--cor-neon);
+}
+
+.sub-chamada {
+    color: var(--cor-subtexto);
+    margin-bottom: 3rem;
+}
+
+.links-redes {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+.card-rede {
+    display: block;
+    padding: 1.2rem;
+    background: var(--bg-card);
+    border-radius: 10px;
+    color: var(--cor-texto);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.1rem;
+    border: 1px solid rgba(255,255,255,0.05);
+    transition: all 0.3s ease;
+}
+
+.card-rede:hover {
+    transform: scale(1.02);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* Cores customizadas no Hover para cada rede */
+.github:hover { border-color: #6e5494; color: #6e5494; }
+.linkedin:hover { border-color: #0077b5; color: #0077b5; }
+.instagram:hover { border-color: #e1306c; color: #e1306c; }
+.whatsapp:hover { border-color: #25d366; color: #25d366; }
