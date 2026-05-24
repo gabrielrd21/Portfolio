@@ -73,7 +73,10 @@ body::after {
 
 .nav-lista {
     display: flex;
+    flex-direction: row;
+    justify-content: center;
     list-style: none;
+    align-items: center;
     gap: 2rem;
 }
 
@@ -84,6 +87,7 @@ body::after {
     font-size: 1rem;
     transition: color 0.3s ease, transform 0.3s ease;
     position: relative;
+    
 }
 
 .nav-lista a:hover, .nav-lista a.active {
@@ -99,6 +103,18 @@ body::after {
     left: 0;
     background-color: var(--cor-neon);
     transition: width 0.3s ease;
+}
+
+.btn-menu {
+    display: none;
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 1.5rem;
+    cursor: pointer;
+    
+    width: 100%;
+    text-align: center;
 }
 
 .nav-lista a:hover::after, .nav-lista a.active::after {
@@ -117,4 +133,38 @@ body::after {
     display: flex;
     align-items: center;
     justify-content: center;
+}
+
+@media (max-width: 768px) {
+    .btn-menu {
+        display: block;
+
+    }
+
+    .nav-lista {
+        display: none;
+        flex-direction: column;
+        
+        position: fixed; 
+        top: 60px;
+        left: 0;
+        width: 100%;
+        background-color: #222;
+        padding: 20px 0;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.5);
+    }
+
+    .nav-lista li {
+        width: 100%;
+        text-align: center;
+    }
+
+    .nav-lista a {
+        display: block;
+        padding: 15px;
+    }
+
+    .nav-lista.mostrar {
+        display: flex; 
+    }
 }
