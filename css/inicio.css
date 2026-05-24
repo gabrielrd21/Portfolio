@@ -1,15 +1,18 @@
 /* css/inicio.css */
 .perfil-section {
     display: flex;
+    flex-direction: row;
     align-items: center;
-    gap: 4rem;
+    justify-content: center;
+    gap: 30px;
     background: var(--bg-card);
-    padding: 3rem;
+    padding: 20px;
     border-radius: 15px;
     border: 1px solid rgba(255, 255, 255, 0.05);
     box-shadow: 0 10px 30px rgba(0,0,0,0.5);
     max-width: 900px;
     width: 100%;
+    margin: 0 auto;
 }
 
 .foto-container {
@@ -38,9 +41,15 @@
     border-radius: 13px;
 }
 
+.info-container {
+    flex: 1;
+    max-width: 100%;
+}
+
 .info-container h1 {
     font-size: 2.5rem;
     margin-bottom: 0.5rem;
+    word-wrap: break-word;
 }
 
 .destaque {
@@ -51,10 +60,41 @@
     color: var(--cor-neon-hover);
     margin-bottom: 1.5rem;
     font-weight: 500;
+    word-wrap: break-word;
 }
 
 .info-container p {
     color: var(--cor-subtexto);
     line-height: 1.6;
     margin-bottom: 1rem;
+    word-wrap: break-word;
+}
+
+@media (max-width: 768px) {
+    .perfil-section {
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+        padding: 15px;
+    }
+
+    .foto-container {
+        width: 180px;
+        margin-bottom: 10px;
+        margin-right: 10%;
+    }
+
+    .info-container {
+        width: 100%;
+        padding: 0 10px;
+        box-sizing: border-box;
+    }
+
+    .info-container h1 {
+        font-size: 1.8rem; 
+    }
+    
+    .info-container h3 {
+        font-size: 1.2rem;
+    }
 }
